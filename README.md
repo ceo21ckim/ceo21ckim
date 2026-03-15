@@ -13,7 +13,6 @@
 | **B.S. & B.A. Degree** | 2015.03 ~ 2021.08 | Double Major Mathematics and Economics | **Myong Ji Univ.** |
 | **M.S. Degree** | 2021.08 ~ 2023.08 | Department of Big Data Analytics | **Kyung Hee Univ.** |
 | **Work experience**| 2023.04 ~ 2023.07 | Data Scientist | **SK Planet** |
-| **Experience** | 2023.11 ~ 2024.02 | Naver Boostcamp AI Tech NLP 6 | **Naver Connect** |
 | **Work Experience** | 2024.02 ~ 2025.10 | AI Consultant | **Deloitte Consulting** | 
 | **Current** | 2025.11 ~ | AI Consultant | **PwC Consulting** |
 
