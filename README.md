@@ -6,51 +6,58 @@
 [![Blog](https://img.shields.io/badge/Blog-000000?style=flat-square&logo=tistory&logoColor=white)](https://ok-lab.tistory.com/)
 [![CV](https://img.shields.io/badge/CV-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1yjjnGhn3v4XH5gaA0Cp5LeIz0NFCF21a/view?usp=sharing)
 
-AI consultant at PwC Consulting in Seoul. I work on recommender systems, mostly explainable recommendation from review text, and on anomaly detection.
+## 🙋 About me
 
-## 🔍 Interests
+- **Now**: AI consultant at PwC Consulting in Seoul
+- **Before**: Deloitte Consulting, SK Planet
+- **Research**: explainable recommendation from review text, and anomaly detection. My paper on [AXCF](https://doi.org/10.1111/exsy.13594) explains a recommendation through the aspects people mention in reviews
+- **I maintain**: [Awesome-Recsys](https://github.com/ceo21ckim/Awesome-Recsys), a weekly updated list of recommender systems papers
+- **I write**: [ok-lab.tistory.com](https://ok-lab.tistory.com/), in Korean
 
-`Recommender Systems` `Natural Language Processing` `Graph Mining` `Anomaly Detection` `Computer Vision`
+![Recommender Systems](https://img.shields.io/badge/Recommender%20Systems-257de0?style=flat-square) ![Natural Language Processing](https://img.shields.io/badge/Natural%20Language%20Processing-257de0?style=flat-square) ![Graph Mining](https://img.shields.io/badge/Graph%20Mining-257de0?style=flat-square) ![Anomaly Detection](https://img.shields.io/badge/Anomaly%20Detection-257de0?style=flat-square) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-257de0?style=flat-square)
 
 ## 🔧 Tech stack
 
-| Area | Stack |
-| :-- | :-- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **Machine learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyG](https://img.shields.io/badge/PyG-3C2179?style=flat-square&logo=pyg&logoColor=white) ![DGL](https://img.shields.io/badge/DGL-1F6FEB?style=flat-square) |
-| **Data** | ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
-| **Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Weights & Biases](https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+<table>
+<tr><th width="167" align="left">Area</th><th width="669" align="left">Stack</th></tr>
+<tr><td><b>Languages</b></td><td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&amp;logo=r&amp;logoColor=white" alt="R"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL"></td></tr>
+<tr><td><b>Machine learning</b></td><td><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/PyG-3C2179?style=flat-square&amp;logo=pyg&amp;logoColor=white" alt="PyG"> <img src="https://img.shields.io/badge/DGL-1F6FEB?style=flat-square" alt="DGL"></td></tr>
+<tr><td><b>Data</b></td><td><img src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&amp;logo=scipy&amp;logoColor=white" alt="SciPy"> <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&amp;logo=apachespark&amp;logoColor=white" alt="PySpark"> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter"></td></tr>
+<tr><td><b>Tools</b></td><td><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django"> <img src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?style=flat-square&amp;logo=weightsandbiases&amp;logoColor=black" alt="Weights &amp; Biases"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"></td></tr>
+</table>
 
 ## 💼 Career
 
-| Period | Role | Organization |
-| :-- | :-- | :-- |
-| **2025.11 ~** | AI Consultant | **PwC Consulting** |
-| 2024.02 ~ 2025.10 | AI Consultant | **Deloitte Consulting** |
-| 2023.04 ~ 2023.07 | Data Scientist | **SK Planet** |
+<table>
+<tr><th width="234" align="left">Period</th><th width="251" align="left">Role</th><th width="351" align="left">Organization</th></tr>
+<tr><td><b>2025.11 ~ now</b></td><td>AI Consultant</td><td><b>PwC Consulting</b></td></tr>
+<tr><td>2024.02 ~ 2025.10</td><td>AI Consultant</td><td><b>Deloitte Consulting</b></td></tr>
+<tr><td>2023.04 ~ 2023.07</td><td>Data Scientist</td><td><b>SK Planet</b></td></tr>
+</table>
 
 ## 📌 Projects
 
 **[Awesome-Recsys](https://github.com/ceo21ckim/Awesome-Recsys)** [![Stars](https://img.shields.io/github/stars/ceo21ckim/Awesome-Recsys?style=flat-square&logo=github&label=stars)](https://github.com/ceo21ckim/Awesome-Recsys/stargazers)<br>
-Recommender systems papers from RecSys, SIGIR, KDD, WWW, CIKM and five more conferences, updated weekly.
+3,500+ recommender systems papers from ten conferences, by topic and by citations, with acceptance rates and submission deadlines.
 
 <details>
 <summary>📂 <b>More repositories</b></summary>
 <br>
 
-| Repository | What it is |
-| :-- | :-- |
-| [DGL-Tutorial](https://github.com/ceo21ckim/DGL-Tutorial) | Graph neural networks with Deep Graph Library and PyTorch, in Korean |
-| [Awesome-Anomaly-Detection](https://github.com/ceo21ckim/Awesome-Anomaly-Detection) | Anomaly detection papers from CVPR, KDD, CIKM and others |
-| [Anomaly-Detection-Tutorial](https://github.com/ceo21ckim/Anomaly-Detection-Tutorial) | Packages, models and datasets for anomaly detection |
-| [AXCF-Pytorch](https://github.com/ceo21ckim/AXCF-Pytorch) | Code for AXCF, aspect-based explainable collaborative filtering |
-| [SASRec-Pytorch](https://github.com/ceo21ckim/SASRec-Pytorch) | Self-attentive sequential recommendation |
-| [NGCF-PyTorch](https://github.com/ceo21ckim/NGCF-PyTorch) | Neural graph collaborative filtering (SIGIR 2019) |
-| [BERT-E2E-ABSA-Pytorch](https://github.com/ceo21ckim/BERT-E2E-ABSA-Pytorch) | End-to-end aspect-based sentiment analysis with BERT |
+<table>
+<tr><th width="268" align="left">Repository</th><th width="568" align="left">What it is</th></tr>
+<tr><td><a href="https://github.com/ceo21ckim/DGL-Tutorial">DGL-Tutorial</a></td><td>Graph neural networks with Deep Graph Library and PyTorch, in Korean</td></tr>
+<tr><td><a href="https://github.com/ceo21ckim/Awesome-Anomaly-Detection">Awesome-Anomaly-Detection</a></td><td>Anomaly detection papers from CVPR, KDD, CIKM and others</td></tr>
+<tr><td><a href="https://github.com/ceo21ckim/Anomaly-Detection-Tutorial">Anomaly-Detection-Tutorial</a></td><td>Packages, models and datasets for anomaly detection</td></tr>
+<tr><td><a href="https://github.com/ceo21ckim/AXCF-Pytorch">AXCF-Pytorch</a></td><td>Code for AXCF, aspect-based explainable collaborative filtering</td></tr>
+<tr><td><a href="https://github.com/ceo21ckim/SASRec-Pytorch">SASRec-Pytorch</a></td><td>Self-attentive sequential recommendation</td></tr>
+<tr><td><a href="https://github.com/ceo21ckim/NGCF-PyTorch">NGCF-PyTorch</a></td><td>Neural graph collaborative filtering (SIGIR 2019)</td></tr>
+<tr><td><a href="https://github.com/ceo21ckim/BERT-E2E-ABSA-Pytorch">BERT-E2E-ABSA-Pytorch</a></td><td>End-to-end aspect-based sentiment analysis with BERT</td></tr>
+</table>
 
 </details>
 
-## 📖 More about me
+## 📖 Papers, awards and more
 
 <details>
 <summary>📄 <b>Papers</b></summary>
